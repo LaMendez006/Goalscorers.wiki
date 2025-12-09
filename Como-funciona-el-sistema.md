@@ -14,6 +14,5 @@ El sistema permite obtener:
 * Partidos perdidos
 * Goles marcados
 * Búsqueda de selecciones por nombre
-***
+
 Se puede consultar cualquier seleccion que esté guardada en el CSV.
-***
